@@ -1,0 +1,40 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+stock_simulation
+stock_simulation.exe
+*.exe
+*.out
+*.app
+
+# Output files (generated during simulation)
+output.csv
+output.json
+
+# Compiler artifacts
+*.o
+*.obj
+*.d
+*.dSYM/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Backup files
+*.bak
+*.backup
